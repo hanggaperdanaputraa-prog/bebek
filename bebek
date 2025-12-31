@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online Saya</title>
+    <style>
+        /* CSS Dasar */
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background: #333; color: #fff; padding: 1rem; text-align: center; position: sticky; top: 0; z-index: 100; }
+        
+        /* Navigasi */
+        nav { display: flex; justify-content: center; background: #444; padding: 0.5rem; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+
+        /* Grid Produk */
+        .container { max-width: 1100px; margin: 20px auto; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+
+        /* Kartu Produk */
+        .product-card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; transition: 0.3s; }
+        .product-card:hover { transform: translateY(-5px); }
+        .product-card img { max-width: 100%; border-radius: 5px; height: 200px; object-fit: cover; }
+        .product-card h3 { margin: 10px 0; font-size: 1.2rem; }
+        .product-card p { color: #27ae60; font-weight: bold; font-size: 1.1rem; }
+        
+        .btn-beli { background: #e67e22; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; width: 100%; }
+        .btn-beli:hover { background: #d35400; }
+
+        footer { text-align: center; padding: 20px; background: #333; color: white; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Warung Digital</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Produk</a>
+    <a href="#">Tentang Kami</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<div class="container">
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Produk 1">
+        <h3>Sepatu Keren</h3>
+        <p>Rp 250.000</p>
+        <button class="btn-beli" onclick="tambahKeKeranjang('Sepatu Keren')">Beli Sekarang</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Produk 2">
+        <h3>Tas Punggung</h3>
+        <p>Rp 150.000</p>
+        <button class="btn-beli" onclick="tambahKeKeranjang('Tas Punggung')">Beli Sekarang</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Produk 3">
+        <h3>Jam Tangan</h3>
+        <p>Rp 500.000</p>
+        <button class="btn-beli" onclick="tambahKeKeranjang('Jam Tangan')">Beli Sekarang</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Produk 4">
+        <h3>Jaket Denim</h3>
+        <p>Rp 350.000</p>
+        <button class="btn-beli" onclick="tambahKeKeranjang('Jaket Denim')">Beli Sekarang</button>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2024 Warung Digital. Semua Hak Dilindungi.</p>
+</footer>
+
+<script>
+    function tambahKeKeranjang(namaProduk) {
+        alert(namaProduk + " telah ditambahkan ke keranjang!");
+    }
+</script>
+
+</body>
+</html>
